@@ -1,0 +1,12 @@
+{
+  "NoArtifactCrates": {
+    "Enabled": true,
+    "Mode": "neutralise",
+
+    "Debug": false,
+    "LogEach": false,
+
+    "SweepSeconds": 60.0,
+    "ClassFragments": [ "artifactcrate" ]
+  }
+}

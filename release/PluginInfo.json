@@ -1,0 +1,7 @@
+{
+  "FullName": "NoArtifactCrates",
+  "Description": "Removes artifact pedestal crates from caves so they cannot block passages. Sweeps on a timer because they respawn. Artifacts are expected to be obtained from drops and creatures instead.",
+  "Version": 1.0,
+  "MinApiVersion": 3.56,
+  "Dependencies": []
+}
